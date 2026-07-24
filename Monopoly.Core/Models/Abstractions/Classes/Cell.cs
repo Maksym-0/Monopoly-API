@@ -16,7 +16,7 @@ namespace Monopoly.Core.Models.Abstractions.Classes
         public Guid Id { get; protected set; }
         
         public Guid BoardId { get; protected set; }
-        public GameBoard? Board { get; protected set; }
+        public GameBoard? Board { get; internal set; }
 
         public int Number { get; protected set; }
         public string Name { get; protected set; }

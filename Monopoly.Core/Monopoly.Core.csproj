@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+<ItemGroup>
+    <InternalsVisibleTo Include="Monopoly.Core.Tests" />
+	<InternalsVisibleTo Include="Monopoly.Application.Tests" />
+</ItemGroup>
+	
 </Project>
