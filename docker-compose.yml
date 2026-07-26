@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  monopoly-db:
+    image: postgres:15-alpine
+    container_name: monopoly-postgres
+    restart: always
+    env_file:
+      - .env
+    environment:
+      - POSTGRES_USER=${POSTGRES_USER}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+      - POSTGRES_DB=${POSTGRES_DB}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      
+  monopoly.api:
+    image: ${DOCKER_REGISTRY-}monopolyapi
+    container_name: monopoly-backend
+    build:
+      context: .
+      dockerfile: Monopoly.API/Dockerfile
+    env_file:
+      - .env
+    environment:
+      - ConnectionStrings__DefaultConnection=Host=monopoly-db;Port=5432;Username=${POSTGRES_USER};Password=${POSTGRES_PASSWORD};Database=${POSTGRES_DB}
+      - JwtSettings__SecretKey=${JWT_SECRET_KEY}
+    ports:
+      - "8080:8080"
+    depends_on:
+      monopoly-db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
