@@ -12,6 +12,7 @@
 - **Мова та фреймворк:** C#, .NET 8, ASP.NET Core Web API
 - **База даних:** PostgreSQL, Entity Framework Core (Code-First)
 - **Автентифікація:** JWT (JSON Web Token) Bearer
+- **Інфраструктура:** Docker, Docker Compose
 
 ---
 
@@ -77,13 +78,21 @@
    git clone https://github.com/Maksym-0/Monopoly-API.git
    ```
 
-2. Оновіть рядок підключення до PostgreSQL (DefaultConnection) та секретний ключ JWT у файлі appsettings.json (проєкт .API) або User Secrets у файлі secrets.json.
+### Варіант 1: Через Docker 
 
-3. Перейдіть до проєкту API та застосуйте міграції через PowerShell (Package Manager Console у Visual Studio):
+2. Створіть файл `.env` на основі `env.example` та вкажіть свої дані.
+3. Виконайте команду в кореневій папці:
    ```bash
-   Update-Database
+   docker-compose up --build
    ```
 
+### Варіант 2: Запуск вручну
+
+2. Оновіть рядок підключення до PostgreSQL (`DefaultConnection`) та секретний ключ JWT у файлі `appsettings.json` (проєкт `.API`) або `secrets.json`.
+3. Застосуйте міграції через PowerShell (Package Manager Console у Visual Studio):
+   ```powershell
+   Update-Database
+   ```
 4. Запустіть проєкт:
    ```bash
    dotnet run
