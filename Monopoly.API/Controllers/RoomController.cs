@@ -1,10 +1,10 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Monopoly.Core.Interfaces.Services;
-using Monopoly.Core.Models.Request;
+using Monopoly.Application.Interfaces.Services;
+using Monopoly.Application.DTO.Requests;
 using System.Security.Claims;
 using Monopoly.API;
-using Monopoly.Core.DTO.Rooms;
+using Monopoly.Application.DTO.Rooms;
 
 namespace Monopoly.Controllers
 {

@@ -2,7 +2,7 @@
 using Monopoly.Core.Interfaces.Repositories;
 using Monopoly.Core.Interfaces.UnitsOfWork;
 using Monopoly.Core.Models.Abstractions.Classes;
-using Monopoly.Core.Models.ApiRequest;
+using Monopoly.Application.DTO.Requests;
 using Monopoly.Core.Models.Game;
 using Monopoly.Core.Models.Game.Cells;
 using Monopoly.Core.Models.Game.OfferSystem;

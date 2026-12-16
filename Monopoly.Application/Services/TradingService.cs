@@ -1,11 +1,11 @@
-﻿using Monopoly.Core.DTO.Games;
-using Monopoly.Core.Interfaces.Services;
+﻿using Monopoly.Application.DTO.Games;
+using Monopoly.Application.Interfaces.Services;
 using Monopoly.Core.Interfaces.UnitsOfWork;
 using Monopoly.Core.Models.Abstractions.Classes;
-using Monopoly.Core.Models.ApiRequest;
+using Monopoly.Application.DTO.Requests;
 using Monopoly.Core.Models.Game;
 using Monopoly.Core.Models.Game.OfferSystem;
-using Monopoly.Core.Models.Service;
+using Monopoly.Application.Common;
 using System.Net;
 
 namespace Monopoly.Application.Services

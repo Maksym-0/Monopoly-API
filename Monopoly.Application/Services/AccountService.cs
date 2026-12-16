@@ -5,10 +5,10 @@ using System.Security.Claims;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.Extensions.Configuration;
 using Monopoly.Core;
-using Monopoly.Core.Interfaces.Services;
+using Monopoly.Application.Interfaces.Services;
 using Monopoly.Core.Models.Account;
-using Monopoly.Core.DTO.Accounts;
-using Monopoly.Core.Models.Service;
+using Monopoly.Application.DTO.Accounts;
+using Monopoly.Application.Common;
 using Monopoly.Core.Interfaces.UnitsOfWork;
 using Monopoly.Core.Models.Room;
 
