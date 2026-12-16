@@ -1,9 +1,9 @@
 ﻿using System.Net;
 using Monopoly.Core;
-using Monopoly.Core.Interfaces.Services;
+using Monopoly.Application.Interfaces.Services;
 using Monopoly.Core.Models.Game;
-using Monopoly.Core.DTO.Games;
-using Monopoly.Core.Models.Service;
+using Monopoly.Application.DTO.Games;
+using Monopoly.Application.Common;
 using Monopoly.Core.Models.Abstractions.Interfaces;
 using Monopoly.Core.Models.Abstractions.Classes;
 using Monopoly.Core.Models.Room;

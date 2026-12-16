@@ -1,8 +1,8 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Monopoly.Core.DTO.Games;
-using Monopoly.Core.Interfaces.Services;
-using Monopoly.Core.Models.ApiRequest;
+using Monopoly.Application.DTO.Games;
+using Monopoly.Application.Interfaces.Services;
+using Monopoly.Application.DTO.Requests;
 using System.Security.Claims;
 
 namespace Monopoly.API.Controllers

@@ -30,7 +30,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Monopoly.Application\Monopoly.Application.csproj" />
-    <ProjectReference Include="..\Monopoly.Core\Monopoly.Core.csproj" />
     <ProjectReference Include="..\Monopoly.DataAccess.Postgres\Monopoly.DataAccess.Postgres.csproj" />
   </ItemGroup>
 
